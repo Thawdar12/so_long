@@ -80,8 +80,7 @@ void	free_all(t_game *data)
 {
 	if (!data)
 		return ;
-	if (data->images)
-		free_img(data);
+	free_img(data);
 	if (data->map)
 	{
 		free_map(data->map);
